@@ -1,0 +1,52 @@
+# --- Carpetas generadas por Unity (BASURA) ---
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# --- Archivos de Autogenerados de Visual Studio / MonoDevelop ---
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# --- Archivos basura del Sistema Operativo ---
+# Mac
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# --- Archivos de VS Code (si lo usas) ---
+.vscode/
+
+# --- Archivos de JetBrains Rider (si lo usas) ---
+.idea/
+
+# --- Builds y Salidas (No subir el juego compilado) ---
+*.apk
+*.aab
+*.unitypackage
+*.app
+*.exe
+
+# --- IMPORTANTE: Excepciones (NUNCA ignorar los .meta) ---
+!*.meta
